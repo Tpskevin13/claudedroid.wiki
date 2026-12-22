@@ -1,0 +1,69 @@
+[Español](El-chat)
+
+## The screen
+
+| Where | Button | What it does |
+| --- | --- | --- |
+| Top | Menu | Your chats, projects, files, terminal and settings |
+| Top | Project name | Changes the project |
+| Top | Session panel | Folder, Git branch, web link, Remote Control, MCP and phone control |
+| Top | New chat (pencil) | Starts from zero. The old chat stays in the menu |
+| Message box | + | Photo, picture, file (up to 30 MB), quick commands and saved texts |
+| Message box | Mode | What Claude can do without asking |
+| Message box | Model | Model and how much Claude thinks (effort) |
+| Message box | Microphone | Dictates |
+| Message box | Send | Turns into **Stop** while Claude works |
+
+**Settings → About → See the tour again** shows them on the screen.
+
+## Modes
+
+| Mode | What Claude does |
+| --- | --- |
+| **Ask first** | Asks before editing files or running commands |
+| **Auto-edit** | Edits files by itself, asks before commands |
+| **Plan** | Only reads and plans. It starts when you tap **Approve plan** |
+
+Start with **Ask first** until you know what Claude usually does. The mode for new chats is in **Settings → Account → Mode for new chats**.
+
+## Permissions
+
+When Claude needs your OK, the chat shows what it wants to do, with **Allow**, **Deny** and sometimes **Always allow**. Read the command before allowing it.
+
+You can also answer from the notification or the widget. To turn that off: **Settings → Security → Allow from notifications**.
+
+## Your messages
+
+Long-press one of your messages to:
+
+- **Edit and send again.**
+- **Undo changes from here:** the files Claude edited go back to how they were before that message. It shows which files first.
+
+Long-press an answer to copy it, share it or hear it with **Read aloud**.
+
+## Quick commands
+
+Type `/` in the empty box, or tap **+ → Quick commands**: Claude Code's commands, such as `/compact`, and the texts you saved.
+
+## Context and plan limits
+
+A ring shows how full the chat is. When it fills up, Claude forgets the start. Tap the ring to see the details, your plan's 5-hour and weekly limits, and **Compact**, which summarizes the chat to make room.
+
+A new chat for each topic also helps, and uses less of your plan.
+
+## Outside the app
+
+- **Notifications:** Claude keeps working with the screen off, and you can reply from its notification.
+- **Widget:** shows what Claude is doing, with Allow, Deny and Stop.
+- **Any app:** select a text → **Ask Claude**, or **Share → Claudedroid**.
+- **Assistant:** **Settings → Chat → Phone assistant**.
+
+## The terminal
+
+**Menu → Open the terminal** opens the full Claude Code in the project's folder. `/exit` leaves you in a normal shell, and `claude` goes back.
+
+```bash
+pkg install git python nodejs          # install tools
+touch ~/.claudedroid/no-autostart      # do not open Claude by itself
+rm ~/.claudedroid/no-autostart         # open it again
+```
