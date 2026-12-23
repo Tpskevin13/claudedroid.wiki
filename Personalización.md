@@ -1,4 +1,4 @@
-[![](https://tpskevin13.github.io/claudedroid/assets/flag-gb.svg) English](Customization) · ![](https://tpskevin13.github.io/claudedroid/assets/flag-es.svg) **Español**
+[![](https://tpskevin13.github.io/claudedroid/assets/flag-gb.svg) English](Customization) · ![](https://tpskevin13.github.io/claudedroid/assets/flag-es.svg) **Español** · [![](https://tpskevin13.github.io/claudedroid/assets/flag-cn.svg) 中文](个性化)
 
 ## Cómo se ve
 

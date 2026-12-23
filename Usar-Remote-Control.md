@@ -1,4 +1,4 @@
-[![](https://tpskevin13.github.io/claudedroid/assets/flag-gb.svg) English](Remote-Control) · ![](https://tpskevin13.github.io/claudedroid/assets/flag-es.svg) **Español**
+[![](https://tpskevin13.github.io/claudedroid/assets/flag-gb.svg) English](Remote-Control) · ![](https://tpskevin13.github.io/claudedroid/assets/flag-es.svg) **Español** · [![](https://tpskevin13.github.io/claudedroid/assets/flag-cn.svg) 中文](使用-Remote-Control)
 
 Es el **Remote Control** propio de Claude Code: Claude trabaja en el celular y le escribís desde [claude.ai/code](https://claude.ai/code) o la app de Claude, en una computadora u otro celular.
 

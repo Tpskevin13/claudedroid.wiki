@@ -1,4 +1,4 @@
-![](https://tpskevin13.github.io/claudedroid/assets/flag-gb.svg) **English** · [![](https://tpskevin13.github.io/claudedroid/assets/flag-es.svg) Español](Tareas-programadas)
+![](https://tpskevin13.github.io/claudedroid/assets/flag-gb.svg) **English** · [![](https://tpskevin13.github.io/claudedroid/assets/flag-es.svg) Español](Tareas-programadas) · [![](https://tpskevin13.github.io/claudedroid/assets/flag-cn.svg) 中文](定时任务)
 
 Claude does something by itself, once or every day, at the time you choose. You get a notification with the answer, which is also kept as a chat.
 

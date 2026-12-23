@@ -1,4 +1,4 @@
-![](https://tpskevin13.github.io/claudedroid/assets/flag-gb.svg) **English** · [![](https://tpskevin13.github.io/claudedroid/assets/flag-es.svg) Español](Usar-Remote-Control)
+![](https://tpskevin13.github.io/claudedroid/assets/flag-gb.svg) **English** · [![](https://tpskevin13.github.io/claudedroid/assets/flag-es.svg) Español](Usar-Remote-Control) · [![](https://tpskevin13.github.io/claudedroid/assets/flag-cn.svg) 中文](使用-Remote-Control)
 
 Claude Code's own **Remote Control**: Claude works on the phone and you write to it from [claude.ai/code](https://claude.ai/code) or the Claude app, on a computer or another phone.
 

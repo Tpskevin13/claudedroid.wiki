@@ -41,3 +41,25 @@
 - [Preguntas frecuentes](Preguntas-frecuentes)
 
 </details>
+
+<details open>
+<summary><img src="https://tpskevin13.github.io/claudedroid/assets/flag-cn.svg" alt="" width="24" height="16"> <b>中文</b></summary>
+
+- [首页](首页)
+- [安装](安装)
+- [聊天](聊天)
+- [项目与文件](项目与文件)
+- [网页链接](网页链接)
+- [使用 Remote Control](使用-Remote-Control)
+- [从电脑使用](从电脑使用)
+- [定时任务](定时任务)
+- [手机控制](手机控制)
+- [MCP 与 GitHub](MCP-与-GitHub)
+- [个性化](个性化)
+- [备份](备份)
+- [Root 与 Shizuku](Root-与-Shizuku)
+- [安全](安全)
+- [故障排除](故障排除)
+- [常见问题](常见问题)
+
+</details>

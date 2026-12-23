@@ -1,4 +1,4 @@
-![](https://tpskevin13.github.io/claudedroid/assets/flag-gb.svg) **English** · [![](https://tpskevin13.github.io/claudedroid/assets/flag-es.svg) Español](Usar-desde-la-compu)
+![](https://tpskevin13.github.io/claudedroid/assets/flag-gb.svg) **English** · [![](https://tpskevin13.github.io/claudedroid/assets/flag-es.svg) Español](Usar-desde-la-compu) · [![](https://tpskevin13.github.io/claudedroid/assets/flag-cn.svg) 中文](从电脑使用)
 
 The phone becomes an **MCP server**: the Claude on your computer controls it. You do not need a Claude account on the phone.
 

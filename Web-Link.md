@@ -1,4 +1,4 @@
-![](https://tpskevin13.github.io/claudedroid/assets/flag-gb.svg) **English** · [![](https://tpskevin13.github.io/claudedroid/assets/flag-es.svg) Español](Enlace-web)
+![](https://tpskevin13.github.io/claudedroid/assets/flag-gb.svg) **English** · [![](https://tpskevin13.github.io/claudedroid/assets/flag-es.svg) Español](Enlace-web) · [![](https://tpskevin13.github.io/claudedroid/assets/flag-cn.svg) 中文](网页链接)
 
 A link that opens your Claudedroid chats in any browser. Claude keeps working on the phone, with its files and your account.
 

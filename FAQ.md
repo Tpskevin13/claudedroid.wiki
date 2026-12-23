@@ -1,4 +1,4 @@
-![](https://tpskevin13.github.io/claudedroid/assets/flag-gb.svg) **English** · [![](https://tpskevin13.github.io/claudedroid/assets/flag-es.svg) Español](Preguntas-frecuentes)
+![](https://tpskevin13.github.io/claudedroid/assets/flag-gb.svg) **English** · [![](https://tpskevin13.github.io/claudedroid/assets/flag-es.svg) Español](Preguntas-frecuentes) · [![](https://tpskevin13.github.io/claudedroid/assets/flag-cn.svg) 中文](常见问题)
 
 **Is it an official Anthropic app?**
 No. It is an unofficial, open-source project. It installs the official Claude Code published by Anthropic.

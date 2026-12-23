@@ -1,4 +1,4 @@
-[![](https://tpskevin13.github.io/claudedroid/assets/flag-gb.svg) English](Root-and-Shizuku) · ![](https://tpskevin13.github.io/claudedroid/assets/flag-es.svg) **Español**
+[![](https://tpskevin13.github.io/claudedroid/assets/flag-gb.svg) English](Root-and-Shizuku) · ![](https://tpskevin13.github.io/claudedroid/assets/flag-es.svg) **Español** · [![](https://tpskevin13.github.io/claudedroid/assets/flag-cn.svg) 中文](Root-与-Shizuku)
 
 **Configuración → Acceso avanzado** permite que Claude ejecute comandos del sistema. Las dos opciones vienen apagadas y la mayoría no las necesita.
 
