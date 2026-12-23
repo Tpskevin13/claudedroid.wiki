@@ -1,4 +1,4 @@
-[Español](Copias-de-seguridad)
+![](https://tpskevin13.github.io/claudedroid/assets/flag-gb.svg) **English** · [![](https://tpskevin13.github.io/claudedroid/assets/flag-es.svg) Español](Copias-de-seguridad)
 
 There are two ways to keep your things:
 

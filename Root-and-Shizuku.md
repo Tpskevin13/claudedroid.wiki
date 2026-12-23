@@ -1,4 +1,4 @@
-[Español](Root-y-Shizuku)
+![](https://tpskevin13.github.io/claudedroid/assets/flag-gb.svg) **English** · [![](https://tpskevin13.github.io/claudedroid/assets/flag-es.svg) Español](Root-y-Shizuku)
 
 **Settings → Advanced access** lets Claude run system commands. Both options are off by default, and most people do not need them.
 

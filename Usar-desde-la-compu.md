@@ -1,4 +1,4 @@
-[English](Use-from-Computer)
+[![](https://tpskevin13.github.io/claudedroid/assets/flag-gb.svg) English](Use-from-Computer) · ![](https://tpskevin13.github.io/claudedroid/assets/flag-es.svg) **Español**
 
 El celular se convierte en un **servidor MCP**: lo controla el Claude de tu computadora. No necesitás una cuenta de Claude en el celular.
 

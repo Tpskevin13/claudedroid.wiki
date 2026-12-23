@@ -1,4 +1,4 @@
-[English](Backups)
+[![](https://tpskevin13.github.io/claudedroid/assets/flag-gb.svg) English](Backups) · ![](https://tpskevin13.github.io/claudedroid/assets/flag-es.svg) **Español**
 
 Hay dos maneras de guardar tus cosas:
 

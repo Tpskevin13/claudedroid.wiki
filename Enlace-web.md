@@ -1,4 +1,4 @@
-[English](Web-Link)
+[![](https://tpskevin13.github.io/claudedroid/assets/flag-gb.svg) English](Web-Link) · ![](https://tpskevin13.github.io/claudedroid/assets/flag-es.svg) **Español**
 
 Un enlace que abre tus chats de Claudedroid en cualquier navegador. Claude sigue trabajando en el celular, con sus archivos y tu cuenta.
 

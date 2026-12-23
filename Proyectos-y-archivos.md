@@ -1,4 +1,4 @@
-[English](Projects-and-Files)
+[![](https://tpskevin13.github.io/claudedroid/assets/flag-gb.svg) English](Projects-and-Files) · ![](https://tpskevin13.github.io/claudedroid/assets/flag-es.svg) **Español**
 
 Un proyecto es una carpeta con sus propios chats. Claude trabaja dentro de esa carpeta. **General** es el de todo lo demás.
 

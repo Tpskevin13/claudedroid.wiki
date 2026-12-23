@@ -1,5 +1,5 @@
 <details open>
-<summary><b>English</b></summary>
+<summary><img src="https://tpskevin13.github.io/claudedroid/assets/flag-gb.svg" alt="" width="24" height="16"> <b>English</b></summary>
 
 - [Home](Home)
 - [Installation](Installation)
@@ -21,7 +21,7 @@
 </details>
 
 <details open>
-<summary><b>Español</b></summary>
+<summary><img src="https://tpskevin13.github.io/claudedroid/assets/flag-es.svg" alt="" width="24" height="16"> <b>Español</b></summary>
 
 - [Inicio](Inicio)
 - [Instalación](Instalación)

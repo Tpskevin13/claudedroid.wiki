@@ -1,8 +1,8 @@
-[English](Home)
+[![](https://tpskevin13.github.io/claudedroid/assets/flag-gb.svg) English](Home) · ![](https://tpskevin13.github.io/claudedroid/assets/flag-es.svg) **Español**
 
 Claudedroid es una app de Android que abre directo en **Claude Code**: un chat en tu celular, con una terminal Linux completa a un toque. Sin configurar la terminal y sin comandos.
 
-[Descargar la última versión](https://github.com/Tpskevin13/claudedroid/releases/latest) · [Página web](https://tpskevin13.github.io/claudedroid/) · [Reportar un problema](https://github.com/Tpskevin13/claudedroid/issues/new)
+[Descargar la última versión](https://github.com/Tpskevin13/claudedroid/releases/latest) · [Página web](https://tpskevin13.github.io/claudedroid/es/) · [Todo en una página](https://tpskevin13.github.io/claudedroid/es/wiki.html) · [Reportar un problema](https://github.com/Tpskevin13/claudedroid/issues/new)
 
 ## Empezá por acá
 

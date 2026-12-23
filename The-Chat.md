@@ -1,4 +1,4 @@
-[Español](El-chat)
+![](https://tpskevin13.github.io/claudedroid/assets/flag-gb.svg) **English** · [![](https://tpskevin13.github.io/claudedroid/assets/flag-es.svg) Español](El-chat)
 
 ## The screen
 

@@ -1,4 +1,4 @@
-[English](MCP-and-GitHub)
+[![](https://tpskevin13.github.io/claudedroid/assets/flag-gb.svg) English](MCP-and-GitHub) · ![](https://tpskevin13.github.io/claudedroid/assets/flag-es.svg) **Español**
 
 ## Servidores MCP
 

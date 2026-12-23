@@ -1,4 +1,4 @@
-[English](Security)
+[![](https://tpskevin13.github.io/claudedroid/assets/flag-gb.svg) English](Security) · ![](https://tpskevin13.github.io/claudedroid/assets/flag-es.svg) **Español**
 
 Claude Code es un agente: ejecuta comandos y edita archivos en tu celular. Así lo podés limitar.
 

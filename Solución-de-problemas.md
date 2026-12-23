@@ -1,4 +1,4 @@
-[English](Troubleshooting)
+[![](https://tpskevin13.github.io/claudedroid/assets/flag-gb.svg) English](Troubleshooting) · ![](https://tpskevin13.github.io/claudedroid/assets/flag-es.svg) **Español**
 
 ## Empezá por Diagnóstico
 

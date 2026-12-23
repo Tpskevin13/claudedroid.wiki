@@ -1,4 +1,4 @@
-[English](Phone-Control)
+[![](https://tpskevin13.github.io/claudedroid/assets/flag-gb.svg) English](Phone-Control) · ![](https://tpskevin13.github.io/claudedroid/assets/flag-es.svg) **Español**
 
 Claude puede ver la pantalla, tocar, deslizar, escribir y abrir apps cuando se lo pedís en el chat. Viene apagado.
 

@@ -1,4 +1,4 @@
-[English](Installation)
+[![](https://tpskevin13.github.io/claudedroid/assets/flag-gb.svg) English](Installation) · ![](https://tpskevin13.github.io/claudedroid/assets/flag-es.svg) **Español**
 
 ## Qué necesitás
 

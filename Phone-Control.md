@@ -1,4 +1,4 @@
-[Español](Control-del-celular)
+![](https://tpskevin13.github.io/claudedroid/assets/flag-gb.svg) **English** · [![](https://tpskevin13.github.io/claudedroid/assets/flag-es.svg) Español](Control-del-celular)
 
 Claude can see the screen, tap, swipe, type and open apps, when you ask for it in the chat. It is off by default.
 
