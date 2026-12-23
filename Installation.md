@@ -23,6 +23,7 @@
 
 | Option | For whom |
 | --- | --- |
+| Recover from Google Drive | You used Claudedroid before and saved a [copy in your Drive](Backups): everything comes back, your account too |
 | Claude subscription | You have a Pro or Max plan. Recommended |
 | Anthropic Console | You pay for what you use with API credits |
 | API key | You already have a key (it starts with `sk-ant-`) |

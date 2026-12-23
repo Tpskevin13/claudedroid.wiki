@@ -23,6 +23,7 @@ En **Configuración → Seguridad**:
 
 - Tus mensajes, y los archivos que Claude lee, van a Anthropic para obtener la respuesta, como en cualquier app de Claude.
 - Los chats, las claves y las sesiones se guardan dentro de la app, en el celular.
+- Si iniciás sesión en **Google Drive**, una copia de todo, también de tus cuentas, va a una carpeta oculta de tu propio Drive. [Ponele una contraseña](Copias-de-seguridad) para que nadie más pueda leerla.
 - El enlace web y el enlace por internet de *Usar desde la compu* pasan por Cloudflare.
 
 ## Comprobar el APK

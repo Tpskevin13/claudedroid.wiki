@@ -16,6 +16,14 @@
 
 **Configuración → Acerca de → Ver el tutorial de nuevo** te los muestra en la pantalla.
 
+## Tus chats
+
+En el menú, mantené apretado un chat para **Subirlo**, **Bajarlo**, **Archivarlo** o **Borrarlo**. En **Más** le cambiás el nombre o lo compartís.
+
+- **Orden:** los que no moviste van por el último mensaje que les mandaste. Abrir uno no lo mueve.
+- **Archivados:** están arriba de todo, en **Archivados**. El buscador también los encuentra. Para sacarlos de ahí, mantenelos apretados y tocá **Desarchivar**.
+- **Más de 50 en un proyecto:** los más viejos se archivan solos. Ninguno se borra si no lo borrás vos.
+
 ## Modos
 
 | Modo | Qué hace Claude |

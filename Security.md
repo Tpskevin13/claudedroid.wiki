@@ -23,6 +23,7 @@ In **Settings → Security**:
 
 - Your messages, and the files Claude reads, go to Anthropic to get an answer, as in any Claude app.
 - Chats, keys and logins are saved inside the app, on the phone.
+- If you sign in to **Google Drive**, a copy of everything, your accounts too, goes to a hidden folder of your own Drive. [Set a password](Backups) so nobody else can read it.
 - The web link and the internet link of *Use from computer* go through Cloudflare.
 
 ## Check the APK

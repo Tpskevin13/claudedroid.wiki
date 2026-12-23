@@ -16,6 +16,14 @@
 
 **Settings → About → See the tour again** shows them on the screen.
 
+## Your chats
+
+In the menu, press and hold a chat to move it **Up** or **Down**, **Archive** it or **Delete** it. In **More** you can rename it or share it.
+
+- **Order:** the ones you did not move go by the last message you sent to them. Opening one does not move it.
+- **Archived:** they are at the very top, in **Archived**. The search finds them too. To take one out, press and hold it and tap **Unarchive**.
+- **More than 50 in a project:** the oldest ones are archived. None is deleted unless you delete it.
+
 ## Modes
 
 | Mode | What Claude does |
