@@ -12,7 +12,7 @@
 | Caja de mensaje | Modo | Qué puede hacer Claude sin preguntar |
 | Caja de mensaje | Modelo | El modelo y cuánto piensa Claude (esfuerzo) |
 | Caja de mensaje | Micrófono | Dicta |
-| Caja de mensaje | Enviar | Se convierte en **Detener** mientras Claude trabaja |
+| Caja de mensaje | Enviar | Se convierte en **Detener** mientras Claude trabaja y la caja está vacía |
 
 **Configuración → Acerca de → Ver el tutorial de nuevo** te los muestra en la pantalla.
 
@@ -40,6 +40,18 @@ Mantené apretado uno de tus mensajes para:
 - **Deshacer cambios desde aquí:** los archivos que editó Claude vuelven a como estaban antes de ese mensaje. Primero te muestra cuáles.
 
 Mantené apretada una respuesta para copiarla, compartirla o escucharla con **Leer en voz alta**.
+
+## Mientras Claude trabaja
+
+- **Mensaje en cola:** escribilo y mandalo. Espera arriba de la caja de mensaje y sale cuando termina la respuesta. Tocalo para editarlo o quitarlo. Si detenés a Claude o hay un error, no se manda solo. La página del enlace web no tiene cola.
+- **Comandos en segundo plano:** lo que Claude deja corriendo sigue después de su respuesta y con la pantalla apagada, hasta un día. Tocá **en segundo plano**, arriba de la caja de mensaje, para ver lo que escribe o detenerlo.
+- **Cuando termina:** si el comando tardó más de un minuto y no estás mirando el chat, una notificación te muestra el final de su salida.
+
+Android igual puede cerrar la app si le limita la batería: mirá [Solución de problemas](Solución-de-problemas).
+
+## Archivos
+
+Tocá el nombre de un archivo en una respuesta, o **Abrir** en un archivo que Claude creó o editó, para verlo, abrirlo en otra app o compartirlo. La vista previa muestra páginas web, imágenes, Markdown, código y texto.
 
 ## Comandos rápidos
 

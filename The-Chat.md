@@ -12,7 +12,7 @@
 | Message box | Mode | What Claude can do without asking |
 | Message box | Model | Model and how much Claude thinks (effort) |
 | Message box | Microphone | Dictates |
-| Message box | Send | Turns into **Stop** while Claude works |
+| Message box | Send | Turns into **Stop** while Claude works and the box is empty |
 
 **Settings → About → See the tour again** shows them on the screen.
 
@@ -40,6 +40,18 @@ Long-press one of your messages to:
 - **Undo changes from here:** the files Claude edited go back to how they were before that message. It shows which files first.
 
 Long-press an answer to copy it, share it or hear it with **Read aloud**.
+
+## While Claude works
+
+- **Queue a message:** write it and send it. It waits above the message box and goes out when the answer ends. Tap it to edit or remove it. If you stop Claude or there is an error, it is not sent by itself. The web link page has no queue.
+- **Background commands:** what Claude leaves running goes on after its answer and with the screen off, for up to a day. Tap **in the background**, above the message box, to see what it writes or stop it.
+- **When it ends:** if the command took more than a minute and you are not looking at the chat, a notification shows the end of its output.
+
+Android can still close the app if the battery is limited: see [Troubleshooting](Troubleshooting).
+
+## Files
+
+Tap a file's name in an answer, or **Open** on a file Claude created or edited, to preview it, open it in another app or share it. The preview shows web pages, pictures, Markdown, code and text.
 
 ## Quick commands
 
