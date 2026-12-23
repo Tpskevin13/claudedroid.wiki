@@ -1,5 +1,9 @@
 [Español](Solución-de-problemas)
 
+## Start with Diagnostics
+
+From v3.3, **Settings → Diagnostics** checks Claude Code, your account, the connection, the base system, the battery, notifications, storage and free space. Tap **Fix** next to anything that fails.
+
 ## Claude stops when I leave the app
 
 Android is limiting it. Go to **Settings → Apps → Claudedroid → Battery** and choose **Unrestricted**. Xiaomi, Samsung, Huawei, Honor and others also have their own list of apps that "sleep": take Claudedroid out of it.
@@ -55,4 +59,8 @@ Your phone or its Android is 32-bit, and Claude Code does not support it.
 
 ## Report a problem
 
-[Open an issue](https://github.com/Tpskevin13/claudedroid/issues/new) with the phone model, the versions of Android and Claudedroid, what you did and what happened. Issues are public: delete keys, links and personal data from logs and screenshots.
+In **Settings → Diagnostics**, tap **Report a problem**. The app writes a report with the phone model, the versions, the result of the checks and the latest error logs. It takes out keys, links, emails and folder names, and never includes your chats.
+
+You can read and edit it before tapping **Open GitHub**. Check it: issues are public. Nothing is published until you confirm on GitHub.
+
+If the app does not open, [open an issue](https://github.com/Tpskevin13/claudedroid/issues/new) with the phone model, the versions of Android and Claudedroid, what you did and what happened.

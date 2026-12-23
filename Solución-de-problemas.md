@@ -1,5 +1,9 @@
 [English](Troubleshooting)
 
+## Empezá por Diagnóstico
+
+Desde la v3.3, **Configuración → Diagnóstico** revisa Claude Code, tu cuenta, la conexión, el sistema base, la batería, las notificaciones, el almacenamiento y el espacio libre. Tocá **Arreglar** al lado de lo que falle.
+
 ## Claude se detiene cuando salgo de la app
 
 Android la está limitando. Andá a **Ajustes → Aplicaciones → Claudedroid → Batería** y elegí **Sin restricciones**. Xiaomi, Samsung, Huawei, Honor y otras marcas también tienen su propia lista de apps que "duermen": sacá a Claudedroid de ahí.
@@ -55,4 +59,8 @@ Probablemente `proot` no pudo iniciar en tu celular. Reportalo con el modelo y l
 
 ## Reportar un problema
 
-[Abrí un issue](https://github.com/Tpskevin13/claudedroid/issues/new) con el modelo del celular, las versiones de Android y Claudedroid, qué hiciste y qué pasó. Los issues son públicos: borrá claves, enlaces y datos personales de los registros y las capturas.
+En **Configuración → Diagnóstico**, tocá **Reportar un problema**. La app escribe un informe con el modelo del celular, las versiones, el resultado de los chequeos y los últimos registros de errores. Quita claves, enlaces, correos y nombres de carpetas, y nunca incluye tus chats.
+
+Podés leerlo y editarlo antes de tocar **Abrir GitHub**. Revisalo: los issues son públicos. No se publica nada hasta que confirmes en GitHub.
+
+Si la app no abre, [abrí un issue](https://github.com/Tpskevin13/claudedroid/issues/new) con el modelo del celular, las versiones de Android y Claudedroid, qué hiciste y qué pasó.
