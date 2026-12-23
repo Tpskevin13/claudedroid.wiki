@@ -6,7 +6,7 @@ Puede ejecutar comandos en la terminal, leer y escribir archivos y, si activás 
 
 ## Activarlo
 
-1. **Configuración → Cuenta → Usar desde la compu (MCP)**. En el primer inicio también podés elegir **Sin cuenta: usar desde la compu (MCP)**.
+1. **Configuración → Claude → Usar desde la compu (MCP)**. En el primer inicio también podés elegir **Sin cuenta: usar desde la compu (MCP)**.
 2. Tocá **Encender**.
 3. Elegí la dirección:
 

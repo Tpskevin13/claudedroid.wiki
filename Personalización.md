@@ -23,7 +23,7 @@ La app solo lee valores de ese archivo. Nunca ejecuta código.
 
 ## Cómo responde Claude
 
-En **Configuración → Cuenta**:
+En **Configuración → Claude**:
 
 - **Modelo y esfuerzo**, y **Modo de los chats nuevos**.
 - **Tu perfil (.md):** quién sos y cómo querés las respuestas. Claude lo lee en todos los chats.

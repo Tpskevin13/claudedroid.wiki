@@ -16,7 +16,7 @@ Ideas:
 
 ## El modo importa
 
-No hay nadie para tocar **Permitir**, así que las tareas usan el modo de **Configuración → Cuenta → Modo de los chats nuevos**:
+No hay nadie para tocar **Permitir**, así que las tareas usan el modo de **Configuración → Claude → Modo de los chats nuevos**:
 
 - **Preguntar:** se rechaza lo que necesita permiso. Sirve para resúmenes y preguntas.
 - **Editar solo:** además puede editar archivos.

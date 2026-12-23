@@ -4,7 +4,7 @@
 
 | Where | Button | What it does |
 | --- | --- | --- |
-| Top | Menu | Your chats, projects, files, terminal and settings |
+| Top | Menu | Your chats (the last one you wrote in goes first), projects, files, terminal and settings |
 | Top | Project name | Changes the project |
 | Top | Session panel | Folder, Git branch, web link, Remote Control, MCP and phone control |
 | Top | New chat (pencil) | Starts from zero. The old chat stays in the menu |
@@ -24,7 +24,7 @@
 | **Auto-edit** | Edits files by itself, asks before commands |
 | **Plan** | Only reads and plans. It starts when you tap **Approve plan** |
 
-Start with **Ask first** until you know what Claude usually does. The mode for new chats is in **Settings → Account → Mode for new chats**.
+Start with **Ask first** until you know what Claude usually does. The mode for new chats is in **Settings → Claude → Mode for new chats**.
 
 ## Permissions
 

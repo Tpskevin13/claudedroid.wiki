@@ -16,7 +16,7 @@ Ideas:
 
 ## The mode matters
 
-Nobody is there to tap **Allow**, so tasks use the mode in **Settings → Account → Mode for new chats**:
+Nobody is there to tap **Allow**, so tasks use the mode in **Settings → Claude → Mode for new chats**:
 
 - **Ask first:** whatever needs permission is refused. Good for summaries and questions.
 - **Auto-edit:** it can also edit files by itself.

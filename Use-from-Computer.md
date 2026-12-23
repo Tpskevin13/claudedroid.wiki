@@ -6,7 +6,7 @@ It can run commands in the terminal, read and write files and, if you turn on ac
 
 ## Turn it on
 
-1. **Settings → Account → Use from computer (MCP)**. On the first start you can also choose **No account: use from computer (MCP)**.
+1. **Settings → Claude → Use from computer (MCP)**. On the first start you can also choose **No account: use from computer (MCP)**.
 2. Tap **Turn on**.
 3. Choose the address:
 

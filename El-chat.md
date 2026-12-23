@@ -4,7 +4,7 @@
 
 | Dónde | Botón | Qué hace |
 | --- | --- | --- |
-| Arriba | Menú | Tus chats, proyectos, archivos, terminal y configuración |
+| Arriba | Menú | Tus chats (primero el último en el que escribiste), proyectos, archivos, terminal y configuración |
 | Arriba | Nombre del proyecto | Cambia de proyecto |
 | Arriba | Panel de la sesión | Carpeta, rama de Git, enlace web, Remote Control, MCP y control del celular |
 | Arriba | Chat nuevo (lápiz) | Empieza de cero. El chat anterior queda en el menú |
@@ -24,7 +24,7 @@
 | **Editar solo** | Edita archivos solo, pregunta antes de ejecutar comandos |
 | **Planear** | Solo lee y planea. Empieza cuando tocás **Aprobar plan** |
 
-Empezá con **Preguntar** hasta que sepas qué suele hacer Claude. El modo de los chats nuevos está en **Configuración → Cuenta → Modo de los chats nuevos**.
+Empezá con **Preguntar** hasta que sepas qué suele hacer Claude. El modo de los chats nuevos está en **Configuración → Claude → Modo de los chats nuevos**.
 
 ## Permisos
 

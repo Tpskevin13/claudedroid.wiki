@@ -23,7 +23,7 @@ The app only reads values from that file. It never runs code from it.
 
 ## How Claude answers
 
-In **Settings → Account**:
+In **Settings → Claude**:
 
 - **Model and effort**, and **Mode for new chats**.
 - **Your profile (.md):** who you are and how you want the answers. Claude reads it in every chat.
