@@ -9,6 +9,9 @@ La app sí (GPLv3). Claude Code necesita un plan de Claude o créditos de la API
 **¿Puedo usarla sin una cuenta de Claude?**
 En el celular, sí: con [Usar desde la compu](Usar-desde-la-compu), lo controla el Claude de tu computadora. También podés usar la terminal y las herramientas.
 
+**¿En qué idiomas está?**
+Inglés, español y, desde la v3.7, chino simplificado. Se cambia en **Configuración → Apariencia → Idioma**. Claude responde en el idioma en el que le escribís.
+
 **¿Funciona sin internet?**
 La terminal sí. El chat no: Claude necesita internet.
 

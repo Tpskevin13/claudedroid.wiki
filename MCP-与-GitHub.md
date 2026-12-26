@@ -4,7 +4,7 @@
 
 MCP 服务器为 Claude 提供更多工具：数据库、日历，或你自己的服务。
 
-1. **Session panel → MCP servers → Add a server**（会话面板 → MCP 服务器 → 添加服务器）。
+1. **会话面板 → MCP 服务器 → 添加服务器**。
 2. 填写名称、地址（`https://…`）和令牌（如果需要）。
 3. Claude 会在你发送下一条消息时连接，并在使用每个工具之前询问。
 
@@ -14,9 +14,11 @@ MCP 服务器为 Claude 提供更多工具：数据库、日历，或你自己�
 
 ## GitHub
 
-1. **Settings → Account → Connect GitHub**（设置 → 账号 → 连接 GitHub）。第一次会安装 GitHub CLI。
-2. 点按 **Open GitHub**（打开 GitHub）：验证码已经复制好了，粘贴并授权即可。
+1. **设置 → 账号 → 连接 GitHub**。第一次会安装 GitHub CLI。
+2. 点按**打开 GitHub**：验证码已经复制好了，粘贴并授权即可。
 
 现在 Claude 可以克隆、提交和推送了。例如：*“克隆我的仓库 my-page，并修复菜单。”*
 
-要断开连接，点按同一行 → **Disconnect**（断开连接）。你也可以在 github.com → Settings → Applications 中撤销授权。
+你也可以自己点按钮操作：**新建项目 → 从 GitHub** 会显示你的仓库，[Git 界面](项目与文件#git)可以提交和推送。
+
+要断开连接，点按同一行 → **断开连接**。你也可以在 github.com → Settings → Applications 中撤销授权。

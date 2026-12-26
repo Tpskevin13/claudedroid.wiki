@@ -8,7 +8,8 @@ There are two ways to keep your things:
 ## Google Drive
 
 1. **Settings → Google Drive → Sign in with Google**, and choose your account.
-2. The first copy starts by itself. Then one is made each day, on Wi-Fi, if something changed.
+2. The app asks if you want a password for the copies. It is recommended.
+3. The first copy starts by itself. Then one is made each day, on Wi-Fi, if something changed.
 
 | Has | Does not have |
 | --- | --- |
@@ -33,7 +34,7 @@ If you keep using both phones, Claude will ask one of them to sign in again.
 ### If it does not work
 
 - **No account shows up:** the phone needs Google services. Use the .zip file.
-- **Google does not recognize this version:** it only works with the APK from [GitHub](https://github.com/Tpskevin13/claudedroid/releases/latest). If you already use that one, try again later: the registration of the app with Google may be pending. If you build it yourself, it has another signature.
+- **Google does not recognize this version:** it only works with the APK from [GitHub](https://github.com/Tpskevin13/claudedroid/releases/latest). If you already use that one, try again later. If you build it yourself, it has another signature.
 
 ## A .zip file
 

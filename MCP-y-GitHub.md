@@ -19,4 +19,6 @@ Los servidores que inician sesión por el navegador (OAuth) todavía no se puede
 
 Ahora Claude puede clonar, hacer commit y push. Por ejemplo: *"Cloná mi repositorio mi-pagina y arreglá el menú."*
 
+Vos también podés, con botones: **Proyecto nuevo → Desde GitHub** muestra tus repositorios, y [la pantalla de Git](Proyectos-y-archivos#git) hace commit y push.
+
 Para sacarlo, tocá la misma fila → **Desconectar**. También podés revocarlo en github.com → Settings → Applications.

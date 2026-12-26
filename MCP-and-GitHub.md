@@ -19,4 +19,6 @@ Servers that sign in through a browser (OAuth) are not supported yet: use one wi
 
 Claude can now clone, commit and push. For example: *"Clone my repository my-page and fix the menu."*
 
+You can do it with buttons too: **New project → From GitHub** shows your repositories, and [the Git screen](Projects-and-Files#git) commits and pushes.
+
 To undo it, tap the same row → **Disconnect**. You can also revoke it on github.com → Settings → Applications.

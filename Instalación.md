@@ -16,7 +16,7 @@
 
 ## 2. Primera configuración
 
-1. **Idioma:** inglés o español.
+1. **Idioma:** inglés, español o chino simplificado.
 2. **¿Instalar Claude Code?** No se descarga nada hasta que elijas **Instalar Claude Code**. Se descarga en segundo plano y podés salir de la app: una notificación te avisa cuando termina.
 3. **Tema:** lo podés cambiar después.
 4. **Iniciá sesión** de una de estas formas:

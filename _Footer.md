@@ -1,1 +1,1 @@
-[Claudedroid](https://github.com/Tpskevin13/claudedroid) · Unofficial project, not affiliated with Anthropic or Termux · Proyecto no oficial, sin relación con Anthropic ni Termux
+[Claudedroid](https://github.com/Tpskevin13/claudedroid) · Unofficial project, not affiliated with Anthropic or Termux · Proyecto no oficial, sin relación con Anthropic ni Termux · 非官方项目，与 Anthropic 和 Termux 无关

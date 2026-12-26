@@ -8,7 +8,8 @@ Hay dos maneras de guardar tus cosas:
 ## Google Drive
 
 1. **Configuración → Google Drive → Iniciar sesión con Google**, y elegí tu cuenta.
-2. La primera copia empieza sola. Después se hace una por día, con Wi-Fi, si algo cambió.
+2. La app te pregunta si querés una contraseña para las copias. Se recomienda ponerla.
+3. La primera copia empieza sola. Después se hace una por día, con Wi-Fi, si algo cambió.
 
 | Tiene | No tiene |
 | --- | --- |
@@ -33,7 +34,7 @@ Si seguís usando los dos celulares, Claude le va a pedir a uno que inicie sesi�
 ### Si no funciona
 
 - **No aparece ninguna cuenta:** el celular necesita los servicios de Google. Usá el archivo .zip.
-- **Google no reconoce esta versión:** solo funciona con el APK de [GitHub](https://github.com/Tpskevin13/claudedroid/releases/latest). Si ya usás ese, probá más tarde: el registro de la app en Google puede estar pendiente. Si la compilás vos, tiene otra firma.
+- **Google no reconoce esta versión:** solo funciona con el APK de [GitHub](https://github.com/Tpskevin13/claudedroid/releases/latest). Si ya usás ese, probá más tarde. Si la compilás vos, tiene otra firma.
 
 ## Un archivo .zip
 

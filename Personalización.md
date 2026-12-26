@@ -5,7 +5,7 @@
 En **Configuración → Apariencia**:
 
 - **Tema:** Oscuro, Negro, Claro y Medianoche, y cuatro con degradado: Nebulosa, Aurora, Atardecer y Océano.
-- **Tamaño del texto** e **Idioma**.
+- **Tamaño del texto** e **Idioma:** inglés, español o chino simplificado.
 - **Uso del chat:** muestra los tokens y el costo debajo del nombre del proyecto. Con Pro o Max no pagás ese costo: es lo que saldría con la API.
 - **Inyección de código:** tus propios colores, burbujas e imagen de fondo. Tocá **Pedirle a Claude** y contale cómo la querés, o editá `~/.claudedroid/style.json`:
 
@@ -38,6 +38,12 @@ En **Configuración → Trabajo → Límite de RAM y CPU**:
 | **Recomendado** | La mitad de la RAM (hasta 4 GB) y menos prioridad |
 | **Ahorro** | Un cuarto de la RAM y la mitad de los núcleos: más lento, pero calienta menos |
 | **Sin límite** | Lo que Claude Code necesite |
+
+## Uso por día
+
+**Configuración → Trabajo → Uso** muestra un gráfico con los tokens y el costo estimado de cada día y cada proyecto. Con **Límite por día** te llega una notificación cuando un día lo pasa. Claude no se detiene.
+
+Cuenta los chats y las tareas programadas de la app, no lo que hagas en la terminal.
 
 ## Opciones del chat
 

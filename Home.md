@@ -8,7 +8,7 @@ Claudedroid is an Android app that opens straight into **Claude Code**: a chat o
 
 1. [Installation](Installation): download the app, install Claude Code and log in.
 2. [The Chat](The-Chat): what each button does, permissions and modes.
-3. [Projects and Files](Projects-and-Files): one folder and one chat for each thing you work on.
+3. [Projects and Files](Projects-and-Files): one folder and its chats for each thing you work on, with an editor and Git.
 
 ## Use it from other places
 
@@ -22,7 +22,7 @@ Not sure which one? See [the comparison](Web-Link#which-one-do-i-need).
 
 ## Do more
 
-- [Scheduled Tasks](Scheduled-Tasks): Claude does something every day at a set time.
+- [Scheduled Tasks](Scheduled-Tasks): Claude does something at a set time, or when a file arrives or the phone is charging.
 - [Phone Control](Phone-Control): Claude sees the screen, taps and types.
 - [MCP and GitHub](MCP-and-GitHub): connect other tools and your repositories.
 - [Customization](Customization): themes, your profile, RAM and CPU limit.

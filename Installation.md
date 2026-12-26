@@ -16,7 +16,7 @@
 
 ## 2. First setup
 
-1. **Language:** English or Spanish.
+1. **Language:** English, Spanish or simplified Chinese.
 2. **Install Claude Code?** Nothing is downloaded until you choose **Install Claude Code**. It downloads in the background, and you can leave the app: a notification tells you when it is done.
 3. **Theme:** you can change it later.
 4. **Log in**, in one of these ways:

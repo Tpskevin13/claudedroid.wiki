@@ -9,6 +9,9 @@ The app is free (GPLv3). Claude Code needs a Claude plan or API credits.
 **Can I use it without a Claude account?**
 On the phone, yes: with [Use from Computer](Use-from-Computer), the Claude on your computer controls it. You can also use the terminal and the tools.
 
+**What languages does it have?**
+English, Spanish and, from v3.7, simplified Chinese. You can change it in **Settings → Appearance → Language**. Claude answers in the language you write in.
+
 **Does it work offline?**
 The terminal does. The chat does not: Claude needs the internet.
 
